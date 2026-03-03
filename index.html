@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Surprise, Tom! 🎉</title>
+    <link href="https://fonts.googleapis.com/css2?family=Fredoka+One&family=Nunito:wght@400;700&display=swap" rel="stylesheet">
+    <link href="style.css" rel="stylesheet">
+</head>
+<body>
+
+    <div class="container">
+        <h1>Hey Tom! 👋</h1>
+        <p class="subtitle">feeling low and just missing ya...</p>
+
+        <div class="btn-wrapper">
+            <button class="hug-btn" id="hugBtn" onclick="sendHug()">
+                🤗 Send a Hug
+            </button>
+            <div class="slide-panel">
+                <img src="me.jpg" alt="Me" class="slide-pic">
+                <div class="slide-text">
+                    <strong>I KNEW YOU'D COME!</strong>
+                    BTW HAVE A FUN DAY AT SCHOOL💛
+                </div>
+            </div>
+        </div>
+
+        <p class="counter">Hugs sent: <span id="count">0</span></p>
+
+        <div class="message-box" id="msgBox">
+            <span class="big-emoji" id="bigEmoji">🤗</span>
+            <p id="msgText">You just got a mega hug from your bestie! Tom, you're literally the best human ever! 🌈✨</p>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
